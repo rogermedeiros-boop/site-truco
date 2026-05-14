@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Como Jogar Truco</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#15803d,#166534);
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+    }
+
+    nav{
+      background:#111827;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#22c55e;
+    }
+
+    section{
+      padding:60px 20px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:15px;
+      margin-top:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    h2{
+      color:#1f8826;
+      margin-bottom:20px;
+      font-size:2rem;
+    }
+
+    ul{
+      margin-left:20px;
+      margin-top:10px;
+    }
+
+    .highlight{
+      color:#facc15;
+      font-weight:bold;
+    }
+
+    footer{
+      background:#111827;
+      text-align:center;
+      padding:25px;
+      margin-top:40px;
+      color:#9ca3af;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background:#22c55e;
+      color:white;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#16a34a;
+      transform:scale(1.05);
+    }
+
+    .cards-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🃏 Como Jogar Truco</h1>
+    <p>
+      Aprenda as regras básicas do Truco Paulista de forma simples e rápida.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#objetivo">Objetivo</a>
+    <a href="#cartas">Cartas</a>
+    <a href="#regras">Regras</a>
+    <a href="#pontuacao">Pontuação</a>
+  </nav>
+
+  <section id="objetivo">
+    <h2>🎯 Objetivo do Jogo</h2>
+
+    <div class="card">
+      <p>
+        O objetivo do Truco é fazer <span class="highlight">12 pontos</span>
+        antes da dupla adversária.
+      </p>
+
+      <p>
+        Cada rodada vale inicialmente <span class="highlight">1 ponto</span>,
+        mas os jogadores podem aumentar o valor gritando:
+      </p>
+
+      <ul>
+        <li>TRUCO → vale 3 pontos</li>
+        <li>SEIS → vale 6 pontos</li>
+        <li>NOVE → vale 9 pontos</li>
+        <li>DOZE → vale 12 pontos</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cartas">
+    <h2>🂡 Ordem das Cartas</h2>
+
+    <div class="cards-grid">
+      <div class="card">
+        <h3>🥇 Manilhas</h3>
+        <p>
+          As cartas mais fortes mudam a cada rodada.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🔥 Carta Virada</h3>
+        <p>
+          A carta virada define quais serão as manilhas.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>📌 Exemplo</h3>
+        <p>
+          Se a carta virada for 7, então as manilhas serão os 8.
+        </p>
+    </div>
+    <img src="WhatsApp Image 2026-05-14 at 07.57.14.jpeg" alt="ordem cartas truco">
+    </div>
+
+ 
+    </section>
+  <section id="regras">
+    <h2>📜 Regras Básicas</h2>
+
+    <div class="card">
+      <ul>
+        <li>Cada jogador recebe 3 cartas.</li>
+        <li>O jogo é disputado em até 3 rodadas.</li>
+        <li>Quem vencer 2 rodadas ganha a mão.</li>
+        <li>Pode blefar para assustar os adversários.</li>
+        <li>Quando alguém grita “TRUCO”, o outro time decide:
+          <ul>
+            <li>Aceitar</li>
+            <li>Correr</li>
+            <li>Pedir aumento</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+ <section id="pontuacao">
+    <h2> ♥️♣️ sinais ♦️♠️ </h2>
+
+    <div class="card">
+<li>😉 Piscar um olho = Gato (Manilha mais forte = Paus: ♣️)</li> 
+<li>😏 Empurrar a bochecha com a língua = Copas (Manilha de Copas: ♥️)</li>
+<li>🤨 Erguer as sobrancelhas = Espadilha (Manilha de Espada:♠️ )</li>
+<li>😛 Mostrar a ponta da língua = Ouros (Manilha de Ouros: ♦️)</li>
+       
+        
+        
+<div style="display: flex; align-items: center; gap: 20px;">
+
+    <img src="ordem de manilhas de truco.jfif"
+    alt="ordem manilhas baralho espanhol"
+    width="600" height="300">
+
+    <div style="font-size: 40px; font-family: Arial; font-weight: bold; color: darkred; text-align: left; line-height: 1.5;">
+        <p>Sinais</p>
+        <p>para</p>
+        <p>quando</p>
+        <p>tiver a</p>
+        <p>manilha</p>
+    </div>
+
+</div>
+    </div>
+  </section>
+
+  <section id="pontuacao">
+    <h2>🏆 Pontuação</h2>
+
+    <div class="card">
+      <p>
+        O primeiro time que alcançar
+        <span class="highlight">12 pontos</span>
+        vence a partida.
+      </p>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>Site criado para ensinar Truco 🃏</p>
+  </footer>
+
+</body>
+</html>
